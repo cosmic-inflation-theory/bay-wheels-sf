@@ -1,5 +1,6 @@
 *.html
 !report.html
+!nyc.html
 !plan.html
 !preview.html
 !preview-light.html
