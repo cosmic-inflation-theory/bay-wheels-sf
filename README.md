@@ -15,7 +15,6 @@ Live map	All ~380 San Francisco stations, tap one for details
 Forecast charts	Expected e-bikes hour by hour for each station
 Typical day	A time-lapse slider showing how a normal day looks
 Closed stations	Stations that are temporarily closed are marked gray, and stations that rarely have e-bikes get a badge
-Trip planner (plan.html)	Pick a start point and departure time, and see which nearby stations are most likely to have an e-bike then
 🗺️ How it works
   Bay Wheels public bike data (GBFS feed)
                   │   checked every 5 minutes
